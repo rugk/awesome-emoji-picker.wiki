@@ -7,4 +7,4 @@ So kannst du Emojis in der Omnibar/Addressleiste/kombinierten Suchleiste (der Ze
 Um dies zu aktivieren, gehe in die Einstellungen des Add-ons (im Add-on-Manager, bspw. indem du auf das Toolbar-Icon rechts klickst und „Erweiterung verwalten“ auswählst) und die Option „Integriere in Addressleiste” aktivierst.
 
 **Hinweis:** Die Benutzung dieser Funktion kann die Arbeitspeicher-Nutzung (RAM-Nutzung) des Browsers erhöhgen, da der Browser die Bibliotheken und Emojis in diesem Fall im RAM aufbewahren muss.  
-Um eien Änderung zu sehen, musst du evt. den Browser neu starten.
+Um eine Änderung zu sehen, musst du evt. den Browser neu starten.
